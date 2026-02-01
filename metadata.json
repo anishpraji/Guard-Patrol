@@ -1,0 +1,7 @@
+{
+  "name": "S-Guard Patrol System",
+  "description": "A comprehensive security guard patrol management system with real-time tracking, QR/NFC scanning simulation, and AI-powered reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
